@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/RifanCTR/RifanCTR/refs/heads/main/assets/profile.svg" alt="animated ascii profile card" width="100%" />
-</p>
-
 <h1 align="center">Frontend Developer FanDev</h1>
 <h3 align="center">Building Web Applications & Exploring Technology</h3>
 
