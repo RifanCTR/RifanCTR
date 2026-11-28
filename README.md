@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RifanCTR/RifanCTR/refs/heads/main/assets/profile.svg" alt="animated ascii profile card" width="100%" />
+</p>
+
 <h1 align="center">Frontend Developer FanDev</h1>
 <h3 align="center">Building Web Applications & Exploring Technology</h3>
 
@@ -36,3 +40,55 @@
   <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/></a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
 </p>
+
+---
+
+<h3 align="left">ASCII Art</h3>
+
+<pre align="center">
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                          ##############                                            
+                                    ##########################                                      
+                                 ################################                                   
+                             ################        ################                               
+                           ##############               ###############                             
+                        ################                  ################                          
+                      ################      #########       ################                        
+                    ##################     ############     ##################                      
+                  ###################     ##############    ####################                    
+                 ####################     ##############    #####################                   
+                  ###################     ##############    ####################                    
+                    ##################     ############     ##################                      
+                      #################      ########      #################                        
+                        ################                    ##############                          
+                           ###############                    #########                             
+                             ################        ####      ######                               
+                                 ##########################                                         
+                                    ########################                                        
+                                           ############                                             
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                                
+</pre>
